@@ -6,7 +6,7 @@
       "name": "lettabox",
       "dependencies": {
         "@letta-ai/letta-code": "0.34.61",
-        "microsandbox": "0.8.2",
+        "microsandbox": "0.8.3",
       },
       "devDependencies": {
         "@biomejs/biome": "2.6.9",
@@ -188,9 +188,9 @@
 
     "@letta-ai/trajectory": ["@letta-ai/trajectory@0.2.0", "", {}, "sha512-biCyT0z8nh4Q8kIqBrPgmzoalacPmosmCpvEjdN9ILpL85+T75b8ahcN9MHPHQUVRj/J7UyQuRahJ4/JdrpCcA=="],
 
-    "@microsandbox/core": ["@microsandbox/core@0.8.2", "", { "dependencies": { "@microsandbox/types": "0.8.2" } }, "sha512-yswK5asqTC/SnOOBKaFJ0V+XvAv13UgK8hihAGh7s7EccsX2fzV6TjMoBqMWYFl5prewb9MbH6cD01OPvBWbOA=="],
+    "@microsandbox/core": ["@microsandbox/core@0.8.3", "", { "dependencies": { "@microsandbox/types": "0.8.3" } }, "sha512-Q5Cm0tGE1xR2DQIFLTC86wVCVRvghV4R3kXMS2hay1xQWuSEhPHzcJV1fbZsN0nDtHZc/yaqDZVrFpqp7X+u+A=="],
 
-    "@microsandbox/types": ["@microsandbox/types@0.8.2", "", {}, "sha512-TDLO7TWC6Kp0TXDXHEMqSGnH0PnJ8ZNHoCAsR/MP+1J2RKCyskw/970Z5G5SE7gl1uHz4c5UznVjQyqKImwMqw=="],
+    "@microsandbox/types": ["@microsandbox/types@0.8.3", "", {}, "sha512-7CPRpDFvUvaCelDWWFFoxjrNBrBrlXWvaM80jutAzGf84lPmoBgXA8xou83ACcuVlWoRav7G3bUREHyjOTbXQg=="],
 
     "@modelcontextprotocol/sdk": ["@modelcontextprotocol/sdk@1.32.2", "", { "dependencies": { "@hono/node-server": "^1.19.9 || ^2.0.5", "ajv": "^8.17.1", "ajv-formats": "^3.0.1", "content-type": "^1.0.5", "cors": "^2.8.5", "cross-spawn": "^7.0.5", "eventsource": "^3.0.2", "eventsource-parser": "^3.0.0", "express": "^5.2.1", "express-rate-limit": "^8.2.1", "hono": "^4.11.4", "jose": "^6.1.3", "json-schema-typed": "^8.0.2", "pkce-challenge": "^5.0.0", "raw-body": "^3.0.0", "zod": "^3.25 || ^4.0", "zod-to-json-schema": "^3.25.1" }, "peerDependencies": { "@cfworker/json-schema": "^4.1.1" }, "optionalPeers": ["@cfworker/json-schema"] }, "sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw=="],
 
@@ -608,7 +608,7 @@
 
     "micromark-util-types": ["micromark-util-types@2.0.3", "", {}, "sha512-oxB2Ik03hI0gv+VNn9tnh1t1YEe9MDPptViAEgfdf3YQHsn0pzGTgCdlSCJXcwhqm8phaEuM7zeEu3QQzVBrPg=="],
 
-    "microsandbox": ["microsandbox@0.8.2", "", { "dependencies": { "@microsandbox/core": "0.8.2" }, "bin": { "msb": "bin/microsandbox.cjs", "microsandbox": "bin/microsandbox.cjs" } }, "sha512-Ct7FiWyVxqmCu2lSuse4gJryFxauDox0oFdMgzcmTqiqazGMsjwxxMOiXIYadGXX0gqQ9Nfvao6yXNQU363gPQ=="],
+    "microsandbox": ["microsandbox@0.8.3", "", { "dependencies": { "@microsandbox/core": "0.8.3" }, "bin": { "msb": "bin/microsandbox.cjs", "microsandbox": "bin/microsandbox.cjs" } }, "sha512-v2i8LKeRRMtQ6A95P1ulEoGKK2THUM/n0TF6MBUka+tuWBXVnpftxI6Gl8OfQVYto4EnAkM4A9YI+R/umBdxkA=="],
 
     "mime-db": ["mime-db@1.54.0", "", {}, "sha512-aU5EJuIN2WDemCcAp2vFBfp/m4EAhWJnUNSSw0ixs7/kXbd6Pg64EmwJkNdFhB8aWt1sH2CTXrLxo/iAGV3oPQ=="],
 
