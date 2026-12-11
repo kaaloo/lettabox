@@ -11,7 +11,7 @@
       "devDependencies": {
         "@biomejs/biome": "2.6.9",
         "@types/bun": "1.4.5",
-        "cve-lite-cli": "1.44.0",
+        "cve-lite-cli": "1.45.0",
         "typescript": "7.0.2",
       },
       "optionalDependencies": {
@@ -420,7 +420,7 @@
 
     "cross-spawn": ["cross-spawn@7.0.6", "", { "dependencies": { "path-key": "^3.1.0", "shebang-command": "^2.0.0", "which": "^2.0.1" } }, "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA=="],
 
-    "cve-lite-cli": ["cve-lite-cli@1.44.0", "", { "dependencies": { "fflate": "^0.8.3", "semver": "^7.8.5", "yaml": "^2.7.1", "yarn-lockfile": "^1.1.0" }, "bin": { "cve-lite": "dist/index.js" } }, "sha512-8aL8TQK66loyY4i2AhKw5CbHK+E24fkM8Tp+93VM+nYCxaxYgLhYRUWOGWGz0c6yp5w4vtm1hDexvz+drOlgnQ=="],
+    "cve-lite-cli": ["cve-lite-cli@1.45.0", "", { "dependencies": { "fflate": "^0.8.3", "semver": "^7.8.5", "yaml": "^2.7.1", "yarn-lockfile": "^1.1.0" }, "bin": { "cve-lite": "dist/index.js" } }, "sha512-qkvUWScZxNwajJP6AHaIwl224OQe79CyYF1mMiejGSmF4mjPOBkRBTWzxhjPw3gIP01tLmhrWXDD3vJqr1mwVg=="],
 
     "data-uri-to-buffer": ["data-uri-to-buffer@4.0.1", "", {}, "sha512-0R9ikRb668HB7QDxT1vkpuUBtqc53YyAwMwGeUFKRojY/NWKvdZ+9UYtRfGmhqNbRkTSVpMbmyhXipFFv2cb/A=="],
 
