@@ -19,7 +19,7 @@
         "@superradcompany/microsandbox-linux-arm64-gnu": "0.8.2",
         "@superradcompany/microsandbox-linux-x64-gnu": "0.8.2",
         "@superradcompany/microsandbox-win32-arm64-msvc": "0.8.2",
-        "@superradcompany/microsandbox-win32-x64-msvc": "0.8.2",
+        "@superradcompany/microsandbox-win32-x64-msvc": "0.8.4",
       },
     },
   },
@@ -262,7 +262,7 @@
 
     "@superradcompany/microsandbox-win32-arm64-msvc": ["@superradcompany/microsandbox-win32-arm64-msvc@0.8.2", "", { "os": "win32", "cpu": "arm64" }, "sha512-i3LFRQWzwLZvP0YwIJ4oZ2/jwTb6S0g8E+EGQALk1+IgWFN+4WLnFEO0097xDcteYb1VRdQ1bUbS7L8RrhN4ww=="],
 
-    "@superradcompany/microsandbox-win32-x64-msvc": ["@superradcompany/microsandbox-win32-x64-msvc@0.8.2", "", { "os": "win32", "cpu": "x64" }, "sha512-kKfZ1RJ62snP2GYdlTJ3uaV9e5K4J6AUciO2K1fqMltNNNRT0IYfEvFod9nDBnwgkydcgL+i6vFtH80dIvZMKw=="],
+    "@superradcompany/microsandbox-win32-x64-msvc": ["@superradcompany/microsandbox-win32-x64-msvc@0.8.4", "", { "os": "win32", "cpu": "x64" }, "sha512-7oKTcHtCGmUDvoyB08Ve99Z9xe0KZBFx2iVaXxMMb2Bi+WQdQBwOzg7NiDJpKj7GPtL83gImGPHgT1ugI5nRew=="],
 
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 

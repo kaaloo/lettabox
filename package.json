@@ -31,7 +31,7 @@
     "@superradcompany/microsandbox-linux-arm64-gnu": "0.8.2",
     "@superradcompany/microsandbox-linux-x64-gnu": "0.8.2",
     "@superradcompany/microsandbox-win32-arm64-msvc": "0.8.2",
-    "@superradcompany/microsandbox-win32-x64-msvc": "0.8.2"
+    "@superradcompany/microsandbox-win32-x64-msvc": "0.8.4"
   },
   "overrides": {
     "glob": "14.0.6",
