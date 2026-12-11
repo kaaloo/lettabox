@@ -16,7 +16,7 @@
       },
       "optionalDependencies": {
         "@superradcompany/microsandbox-darwin-arm64": "0.8.2",
-        "@superradcompany/microsandbox-linux-arm64-gnu": "0.8.2",
+        "@superradcompany/microsandbox-linux-arm64-gnu": "0.8.4",
         "@superradcompany/microsandbox-linux-x64-gnu": "0.8.2",
         "@superradcompany/microsandbox-win32-arm64-msvc": "0.8.2",
         "@superradcompany/microsandbox-win32-x64-msvc": "0.8.2",
@@ -256,7 +256,7 @@
 
     "@superradcompany/microsandbox-darwin-arm64": ["@superradcompany/microsandbox-darwin-arm64@0.8.2", "", { "os": "darwin", "cpu": "arm64" }, "sha512-xW9M0P9QaZC3ti6uxKcrCjTPORdE8J51ro+eLJXdBEggYV46SR5H++dCJMNoTd56oU5UNdnpKIoThRj8A6sD8A=="],
 
-    "@superradcompany/microsandbox-linux-arm64-gnu": ["@superradcompany/microsandbox-linux-arm64-gnu@0.8.2", "", { "os": "linux", "cpu": "arm64" }, "sha512-eDSiOYggomxCHRCQTFs/7HtDpc4f+6rrMBN5L2A9bHFkETV08sKHOLs8Hg8+1fafqk3T/zmkU8sbti+hgmQSDQ=="],
+    "@superradcompany/microsandbox-linux-arm64-gnu": ["@superradcompany/microsandbox-linux-arm64-gnu@0.8.4", "", { "os": "linux", "cpu": "arm64" }, "sha512-IJete7iRvFIT3B4k3dwh74YAbwOC32rbTbl5C531nFooAm9n7kT9vd+IzdiCbDtjt+07rn57QxAq+84rAmdiyQ=="],
 
     "@superradcompany/microsandbox-linux-x64-gnu": ["@superradcompany/microsandbox-linux-x64-gnu@0.8.2", "", { "os": "linux", "cpu": "x64" }, "sha512-4bagck6VAnZFbb820tWSGA12/D1AqiFyQUvnkylkuySvt7zq20KkVTX4nnA8e5O3ESGe1TWpmhhrEhDbwjh9vw=="],
 
