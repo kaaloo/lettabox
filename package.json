@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@letta-ai/letta-code": "0.34.61",
-    "microsandbox": "0.8.2"
+    "microsandbox": "0.8.4"
   },
   "optionalDependencies": {
     "@superradcompany/microsandbox-darwin-arm64": "0.8.2",
