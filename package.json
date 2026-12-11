@@ -17,21 +17,21 @@
     "smoke": "bun run src/cli.ts --version"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/bun": "1.4.5",
-    "cve-lite-cli": "1.44.0",
+    "cve-lite-cli": "1.45.0",
     "typescript": "7.0.2"
   },
   "dependencies": {
-    "@letta-ai/letta-code": "0.34.76",
-    "microsandbox": "0.8.2"
+    "@letta-ai/letta-code": "0.34.89",
+    "microsandbox": "0.8.4"
   },
   "optionalDependencies": {
-    "@superradcompany/microsandbox-darwin-arm64": "0.8.2",
-    "@superradcompany/microsandbox-linux-arm64-gnu": "0.8.2",
-    "@superradcompany/microsandbox-linux-x64-gnu": "0.8.2",
-    "@superradcompany/microsandbox-win32-arm64-msvc": "0.8.2",
-    "@superradcompany/microsandbox-win32-x64-msvc": "0.8.2"
+    "@superradcompany/microsandbox-darwin-arm64": "0.8.4",
+    "@superradcompany/microsandbox-linux-arm64-gnu": "0.8.4",
+    "@superradcompany/microsandbox-linux-x64-gnu": "0.8.4",
+    "@superradcompany/microsandbox-win32-arm64-msvc": "0.8.4",
+    "@superradcompany/microsandbox-win32-x64-msvc": "0.8.4"
   },
   "overrides": {
     "glob": "14.0.6",
